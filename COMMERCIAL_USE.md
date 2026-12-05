@@ -8,4 +8,4 @@ Commercial use includes using the software in a paid product or service, reselli
 
 If you want commercial rights, you must obtain separate written permission from the copyright holder.
 
-Copyright 2026 Mayas Ötegen
+Copyright 2026 Midnight Lab
