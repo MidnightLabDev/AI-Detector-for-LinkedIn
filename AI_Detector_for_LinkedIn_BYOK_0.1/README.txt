@@ -1,4 +1,4 @@
-AI Detector for LinkedIn® 0.1
+AI Detector for LinkedIn® 0.1.1
 
 This build uses Zhuque AI only.
 
